@@ -11,6 +11,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0148-sort-list) |
+| [0541-reverse-string-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -23,4 +24,8 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0148-sort-list) |
+## String
+|  |
+| ------- |
+| [0541-reverse-string-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 <!---LeetCode Topics End-->
