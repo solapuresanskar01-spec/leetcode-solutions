@@ -42,6 +42,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0605-can-place-flowers](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0605-can-place-flowers) |
 ## Monotonic Stack
 |  |
@@ -55,4 +56,8 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0605-can-place-flowers) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
