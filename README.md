@@ -34,6 +34,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | ------- |
 | [0020-valid-parentheses](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0155-min-stack](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0155-min-stack) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -60,4 +61,8 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
