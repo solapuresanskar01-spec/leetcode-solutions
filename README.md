@@ -47,6 +47,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0055-jump-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -62,11 +63,13 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0605-can-place-flowers](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0605-can-place-flowers) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 ## Design
