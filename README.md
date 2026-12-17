@@ -37,6 +37,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0020-valid-parentheses](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -70,4 +71,9 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
