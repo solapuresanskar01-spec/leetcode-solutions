@@ -53,6 +53,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0238-product-of-array-except-self](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0605-can-place-flowers](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0605-can-place-flowers) |
+| [0643-maximum-average-subarray-i](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -86,4 +87,8 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
