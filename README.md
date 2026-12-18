@@ -51,6 +51,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0084-largest-rectangle-in-histogram](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0238-product-of-array-except-self](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0605-can-place-flowers](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0605-can-place-flowers) |
 ## Monotonic Stack
 |  |
@@ -81,4 +82,8 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
