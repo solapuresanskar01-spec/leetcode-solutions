@@ -12,6 +12,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | ------- |
 | [0148-sort-list](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0541-reverse-string-ii) |
 ## Divide and Conquer
@@ -53,6 +54,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0134-gas-station) |
 | [0238-product-of-array-except-self](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 ## Monotonic Stack
