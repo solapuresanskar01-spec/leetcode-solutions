@@ -95,4 +95,8 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+## Math
+|  |
+| ------- |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/1716-calculate-money-in-leetcode-bank) |
 <!---LeetCode Topics End-->
