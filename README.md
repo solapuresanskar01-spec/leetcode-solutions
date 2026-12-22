@@ -55,6 +55,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0134-gas-station](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0134-gas-station) |
 | [0238-product-of-array-except-self](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 ## Monotonic Stack
@@ -71,6 +72,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0055-jump-game](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0134-gas-station) |
+| [0334-increasing-triplet-subsequence](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0605-can-place-flowers) |
 ## Dynamic Programming
 |  |
@@ -99,4 +101,8 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 |  |
 | ------- |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/1716-calculate-money-in-leetcode-bank) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
