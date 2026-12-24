@@ -111,6 +111,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
@@ -118,6 +119,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
@@ -125,11 +127,13 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
