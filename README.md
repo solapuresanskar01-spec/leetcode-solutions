@@ -117,6 +117,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0111-minimum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0437-path-sum-iii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
@@ -127,6 +128,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0111-minimum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0437-path-sum-iii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -144,6 +146,7 @@ My LeetCode solutions in C++, with explanations and optimized approaches.
 | [0111-minimum-depth-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0437-path-sum-iii](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/solapuresanskar01-spec/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
